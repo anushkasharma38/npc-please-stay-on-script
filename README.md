@@ -8,7 +8,7 @@
 
 > **The blue knight is on a quest. He is also an idiot. Keep him on script.**
 
-[![Play Now](https://img.shields.io/badge/▶_PLAY_THE_GAME-Free_in_your_browser-2e7d32?style=for-the-badge)](https://anushkasharma38.github.io/npc-please-stay-on-script/)
+[![Play Now](https://img.shields.io/badge/▶_PLAY_THE_GAME-Free_in_your_browser-2e7d32?style=for-the-badge)](https://npc-please-stay-on-script.vercel.app/)
 
 **No download · No sign-in · Works on desktop & mobile**
 
@@ -36,7 +36,9 @@ Your job? **Drag, flip, stash and improvise** behind the scenes so his quest *lo
 
 ## ▶️ Play
 
-### 👉 **[anushkasharma38.github.io/npc-please-stay-on-script](https://anushkasharma38.github.io/npc-please-stay-on-script/)**
+### 👉 **[npc-please-stay-on-script.vercel.app](https://npc-please-stay-on-script.vercel.app/)**
+
+Mirror (permanent backup): [anushkasharma38.github.io/npc-please-stay-on-script](https://anushkasharma38.github.io/npc-please-stay-on-script/)
 
 Select **Play Game**, choose a chapter on the map, then pick a reply to start. New here? Open **How to play** from the main menu for a guided introduction.
 
