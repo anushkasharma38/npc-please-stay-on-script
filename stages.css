@@ -1,0 +1,96 @@
+.sprite.boss{background-image:url(assets/boss.png)}
+#levels{font-size:calc(var(--btn)/17);--face:linear-gradient(#794895,#643287 45%,#4b266b 46%,#5b2f7a)}
+#levels .sprite{width:2.05em}
+.picker{width:min(565px,98vw);padding-block:clamp(18px,3vh,32px)}
+.picker #chapterList button{gap:13px;padding:9px 12px;margin:8px 0;box-shadow:0 2px #150e28;border:1px solid #70578d}
+.picker #chapterList button:hover{border-color:var(--gold);background:#3a2e58}
+.picker #chapterList strong,.picker #chapterList em{display:block}
+.picker #chapterList strong{color:#fff6cd;font-size:18px}
+.picker #chapterList em{font-size:15px;line-height:1.2;color:#dcd9f7;font-style:normal}
+#chapterList .sprite{width:48px}
+#choices{display:flex;background:#19122d;border-radius:10px;padding:4px;margin:0 auto 12px;max-width:300px}
+#choices button{flex:1;padding:6px;border-radius:7px}
+#choices button[aria-pressed=true]{color:#402023;background:linear-gradient(#ffe782,#ffad35);box-shadow:inset 0 -3px #d57730}
+#choices #hard[aria-pressed=true]{background:linear-gradient(#ffb38c,#fa6553);color:#391428}
+#game{--chat:clamp(46px,6.4dvh,70px);grid-template-rows:var(--top) var(--chat) minmax(0,1fr) var(--bottom)}
+#game.quiet{grid-template-rows:var(--top) minmax(0,1fr) var(--bottom)}
+#commentary{display:flex;justify-content:center;align-items:center;position:relative;background:linear-gradient(90deg,#1c142c,#38214c,#1c142c);gap:10px;overflow:hidden;box-shadow:0 3px 0 #291734;z-index:3;padding:1px 5vw}
+#commentIcon .sprite{width:calc(var(--chat) * .84)}
+#banter{font:italic 900 clamp(20px,min(2.34vw,3.9dvh),36px)/1 Round,sans-serif;position:relative;max-width:80%;color:#fff3b6;text-shadow:0 3px #1d102c;text-align:center;text-wrap:balance}
+#banter.live{animation:quip .26s ease-out}
+@keyframes quip{0%{transform:scale(.85) rotate(2deg);opacity:.6}60%{transform:scale(1.04) rotate(-1deg)}}
+#history{margin-left:5px;display:flex;align-items:center;justify-content:center;gap:4px;min-width:48px;padding:3px 7px;color:white;border-radius:9px;background:#190d2f80}
+#history .sprite{width:28px}
+#lastJoke{color:#ffde76;font-size:20px;font-style:italic;margin-top:16px}
+.log{display:flex;flex-direction:column;width:min(500px,97%);max-height:85dvh}
+.log .preview{gap:8px;font-size:17px;color:#ffeeb4}
+.log .preview .tri{margin-left:auto}
+.log .mini{margin:4px auto}
+#game:not([data-chapter="0"]) #field:before,.map.adventure{background-image:url(assets/places.png);background-size:200% 200%;background-position:var(--place)}
+[data-chapter="1"]{--place:0% 0%}
+[data-chapter="2"]{--place:100% 0%}
+[data-chapter="3"]{--place:0% 100%}
+[data-chapter="4"]{--place:100% 100%}
+.map.adventure{touch-action:none;cursor:pointer}
+.map.adventure>:not(canvas){display:none!important}
+#game.danger-zone .meter>div{border-color:#ff7154;box-shadow:0 0 18px #e72b546e}
+#special{display:flex;gap:14px;justify-content:center;align-items:center;flex:none}
+#special .power{min-width:94px;min-height:54px;justify-content:center;text-align:center;touch-action:none}
+#special #resetRoom{--face:linear-gradient(#844797,#4f2863);--rim:#f6c1ff}
+#special .down{filter:brightness(1.4);transform:translateY(3px)}
+#game:not([data-chapter="0"]) .intent strong{font-size:clamp(18px,1.65vw,24px)}
+#game:not([data-chapter="0"]) .intent{max-width:775px}
+#game .intent small,#game header small{font:900 14px Round;line-height:1.1}
+#intentHint{font-size:clamp(14px,1.23vw,18px)}
+#game:not([data-chapter="0"]) #intentIcon .sprite{width:clamp(46px,6vw,72px)}
+#game:not([data-chapter="0"]) .meter>div{height:20px}
+@media(min-width:961px){#game header{gap:2.6vw}#game footer{gap:1.7vw}}
+@media(max-width:960px){
+ #game .intent small,#game header small{font-size:12px}
+ #special .power{min-height:42px;min-width:70px}
+ #game:not([data-chapter="0"]) .intent strong{font-size:16px}
+ #game:not([data-chapter="0"]) #intentHint{font-size:14px}
+}
+@media(max-aspect-ratio:1/1){
+ #game{--chat:64px;--bottom:175px}
+ #game:not([data-chapter="0"]) #intentIcon{display:none}
+ #game:not([data-chapter="0"]) .intent{justify-content:center;text-align:center}
+ #game:not([data-chapter="0"]) .intent strong{display:block;margin:3px auto}
+ #special{width:100%}
+ #special .power{width:43%;max-width:210px;display:flex}
+ #special #dash,#special #reel{width:65%;min-height:48px}
+ #commentary{padding:0 6px;gap:3px}
+ #banter{font-size:clamp(18px,4vw,24px)}
+ #banter.long{font-size:clamp(15px,3.7vw,21px)}
+ #commentIcon .sprite{width:38px}
+ #history{margin:0;padding:3px 5px;gap:1px;font-size:14px}
+ #history .sprite{width:24px}
+ #game:not([data-chapter="0"]) .meter>div{height:14px}
+ .map.adventure{width:min(100cqw,140cqh);aspect-ratio:1.4}
+}
+@media(max-width:540px){
+ .picker #chapterList button{padding:7px 8px;gap:7px}
+ .picker #chapterList strong{font-size:16px}
+ .picker #chapterList em{font-size:14px}
+ .picker #chapterList .sprite{width:36px}
+ .picker #chapterList b{font-size:13px}
+ #game header small{font-size:11px}
+ .map.adventure{aspect-ratio:1.21;width:min(100cqw,121cqh)}
+}
+@media(max-height:740px) and (orientation:portrait){
+ #game{--chat:53px;--top:74px;--bottom:149px}
+ #game:not([data-chapter="0"]) .intent strong{font-size:15px}
+ #game:not([data-chapter="0"]) #intentHint{font-size:13px}
+}
+@media(max-height:555px) and (orientation:landscape){
+ #game{--chat:34px;--bottom:64px;--top:47px}
+ #game #intentIcon{display:none}
+ #game #intentHint,#game:not([data-chapter="0"]) #intentHint{font-size:12px}
+ #game .intent small{display:none}
+ #game header small{font-size:11px}
+ #game:not([data-chapter="0"]) .intent strong{font-size:14px}
+ #game:not([data-chapter="0"]) .meter>div{height:12px}
+ #banter{font-size:17px}#banter.long{font-size:15px}
+ #special .power{min-width:48px}
+ .map.adventure{aspect-ratio:1.78;width:min(100cqw,178cqh)}
+}

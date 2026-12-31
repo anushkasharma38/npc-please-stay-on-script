@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#201837"><title>NPC: Please Stay on Script</title>
+<link rel="preload" href="assets/title.png" as="image"><link rel="preload" href="assets/logo.png" as="image">
+<link rel="stylesheet" href="style.css?v=120"><link rel="preload" as="image" href="assets/places.png" fetchpriority="low"><link rel="stylesheet" href="stages.css?v=120"><link rel="stylesheet" href="realm.css?v=120"></head>
+<body>
+<section id="home" aria-label="Main menu">
+<div class="fireflies" aria-hidden="true"></div>
+<div class="corner">
+<button class="square" id="homeSound" aria-label="Mute sound" title="Mute sound"></button>
+<button class="square" id="settings" aria-label="Settings" title="Settings"><i data-art="18"></i></button>
+</div>
+<div class="start">
+<h1><img src="assets/logo.png" alt="NPC: Please Stay on Script"></h1>
+<div class="options">
+<button id="play" class="button gold"><i class="tri"></i>Play Game</button>
+<button id="levels" class="button"><i data-art="63"></i>My NPC</button>
+<button id="memes" class="button"><i data-art="17"></i>Meme Box</button>
+</div></div>
+<button id="help" class="square" aria-label="How to play" title="How to play"><i data-art="19"></i></button>
+</section>
+<main id="game" hidden>
+<header>
+<div class="level"><small id="chapterLabel"></small><h2 id="levelTitle"></h2><span id="goalText"></span></div>
+<div class="meter"><small><span id="risk">Chaos</span> <b id="chaosText"></b></small><div><div id="chaosFill"></div></div></div>
+<div><small id="clockLabel">Time</small><b id="time"></b></div>
+<div><small id="goalLabel">Rescues</small><b id="rescues"></b></div>
+<div class="score"><small>Score</small><b id="score"></b></div>
+<div class="tools"><button id="sound" class="square" aria-label="Toggle sound"></button><button id="pause" class="square" aria-label="Pause game"><i class="bars"></i></button></div>
+</header>
+<div id="commentary"><div id="commentIcon"></div><div id="author"></div><div id="banter" aria-live="polite"></div><button id="love" aria-label="Like this comment"></button><button id="history" title="Pause and read comments" aria-label="Read meme comments"></button></div>
+<section id="field"><div id="dance" hidden></div><div id="shout" hidden></div><div id="aura" title="Aura"></div><div id="random" hidden></div>
+<div id="map" class="map" aria-label="Village of Bramblewick">
+<canvas id="world" width="1000" height="625" aria-label="Sir Clueless follows the dotted path. Click anywhere to move your NPC."></canvas>
+<div class="goal" id="goal"><i data-art="28"></i><b>Castle</b></div>
+<div id="stashLeft" class="stash" role="button" tabindex="0" aria-label="Left safe stash"><i data-art="5"></i><b>Stash</b></div>
+<div id="stashRight" class="stash" role="button" tabindex="0" aria-label="Right safe stash"><i data-art="5"></i><b>Stash</b></div>
+<div id="props"></div><button id="panicTarget" class="panic-target hidden" aria-label="Emergency rescue target"><span id="panicIcon"></span><b id="panicCount"></b></button>
+<div id="speech" class="speech"><span id="speechText"></span></div>
+<div id="heroTag" class="hero-tag">Hero</div><div id="npcTag" class="npc-tag">You</div>
+<div id="combo" class="combo hidden"></div>
+<div id="freezeOverlay" class="freeze-overlay hidden"></div>
+</div>
+<div id="panicBanner" class="panic-banner hidden" aria-live="polite"></div>
+<div id="toast" class="toast" aria-live="polite"></div>
+</section>
+<footer>
+<div class="intent"><span id="intentIcon"></span><div><small id="intentLabel"></small><strong id="intentText"></strong><div id="intentHint"></div></div></div>
+<div id="special" hidden></div><div class="powers" id="powers">
+<button class="power" id="freeze"><i data-art="8"></i><div>Freeze<small id="freezeStatus"></small></div><span class="cooldown" id="freezeCD"></span></button>
+<button class="power" id="lure"><i data-art="7"></i><div>Fake Quest<small id="lureStatus"></small></div><span class="cooldown" id="lureCD"></span></button>
+</div></footer></main>
+<div id="overlay" class="overlay hidden"></div>
+<div class="overlay hidden" id="modal"><div id="modalContent" class="panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></div></div>
+
+<input id="clip" type="file" hidden accept="audio/*">
+<script src="memes.js?v=120"></script><script src="game.js?v=120"></script>
+<script src="chapters.js?v=120"></script><script src="realm.js?v=120"></script><script src="missions.js?v=120"></script><script src="chaos.js?v=120"></script></body></html>
